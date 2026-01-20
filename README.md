@@ -1,8 +1,9 @@
-Assignment - WEB Practicum 2025–2026
+## Assignment - WEB Practicum 2025–2026
+
 An educational web project developed as part of a practicum for the academic year **2025–2026**.  
 The project represents a static website built with **HTML, CSS, JavaScript, and Bootstrap**.
 
-## ⚙️ Features
+## Features
 - Responsive navigation using Bootstrap
 - Modular JavaScript structure (`utils.js`)
 - Utility functions:
@@ -14,4 +15,4 @@ The project represents a static website built with **HTML, CSS, JavaScript, and 
 ---
 
 
-**This project was developed and intended for educational use only and is not designed for commercial purposes.**
+## **This project was developed and intended for educational use only and is not designed for commercial purposes.**
